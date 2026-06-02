@@ -1,0 +1,346 @@
+/* ================================================= */
+/* RESET GERAL */
+/* Remove margens e espaçamentos padrão dos elementos */
+/* e facilita o controle do layout */
+/* ================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================================= */
+/* CONFIGURAÇÕES GERAIS DA PÁGINA */
+/* ================================================= */
+
+/* Permite rolagem suave ao clicar nos links internos */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Estilização padrão do corpo da página */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #a682c4;
+  line-height: 1.6;
+}
+
+/* Faz com que as imagens se adaptem ao tamanho do container */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Remove o sublinhado padrão dos links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Container centralizador utilizado em várias seções */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ================================================= */
+/* HEADER (CABEÇALHO) */
+/* ================================================= */
+
+.topo {
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  padding: 20px 0;
+
+  /* Mantém o cabeçalho visível durante a rolagem */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Organiza logo e menu lado a lado */
+.topo .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Estilização da logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Organização horizontal dos itens do menu */
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+/* Estilo dos links do menu */
+.menu a {
+  color: #a682c4;
+  transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse sobre os links */
+.menu a:hover {
+  color: #48a793;
+}
+
+/* ================================================= */
+/* BANNER PRINCIPAL */
+/* ================================================= */
+
+.banner {
+  padding: 90px 0;
+}
+
+/* Layout em duas colunas */
+.banner-conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Título principal do banner */
+.banner-texto h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* Texto descritivo do banner */
+.banner-texto p {
+  color: #48a793;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* ================================================= */
+/* BOTÕES */
+/* ================================================= */
+
+.botao {
+  display: inline-block;
+  background-color: #a682c4;
+  color: #cef3eb;
+
+  padding: 14px 28px;
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+
+/* Efeito visual ao passar o mouse */
+.botao:hover {
+  background-color: #48a793;
+  transform: translateY(-2px);
+}
+
+/* ================================================= */
+/* CONFIGURAÇÃO GERAL DAS SEÇÕES */
+/* ================================================= */
+
+.secao {
+  padding: 80px 0;
+}
+
+/* Fundo cinza claro utilizado em algumas seções */
+.fundo-claro {
+  background-color: #f7f7f7;
+}
+
+/* ================================================= */
+/* SEÇÃO SOBRE */
+/* ================================================= */
+
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* ================================================= */
+/* TÍTULOS E TEXTOS */
+/* ================================================= */
+
+/* Estilo dos títulos das seções */
+.sobre h2,
+.produto h2,
+.contato h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+/* Estilo dos parágrafos */
+.sobre p,
+.produto p,
+.contato p {
+  color: #48a793;
+  font-size: 17px;
+}
+
+/* ================================================= */
+/* BENEFÍCIOS */
+/* ================================================= */
+
+/* Título centralizado da seção */
+.titulo-central {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* Grade dos cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Aparência individual dos cards */
+.card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+  transition: 0.3s;
+}
+
+/* Efeito de destaque ao passar o mouse */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Título do card */
+.card h3 {
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+/* Texto do card */
+.card p {
+  color: #48a793;
+}
+
+/* ================================================= */
+/* SEÇÃO PRODUTO */
+/* ================================================= */
+
+/* Layout em duas colunas */
+.produto-conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* ================================================= */
+/* SEÇÃO CONTATO */
+/* ================================================= */
+
+.contato {
+  background-color: #a682c4;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Texto da seção de contato */
+.contato p {
+  color: #dddddd;
+  margin-bottom: 25px;
+}
+
+/* Botão personalizado da seção contato */
+.contato .botao {
+  background-color: #ffffff;
+  color: #48a793;
+}
+
+/* Efeito do botão ao passar o mouse */
+.contato .botao:hover {
+  background-color: #dddddd;
+}
+
+/* ================================================= */
+/* RODAPÉ */
+/* ================================================= */
+
+.rodape {
+  background-color: #48a793;
+  color: #ffffff;
+
+  text-align: center;
+  padding: 20px;
+
+  font-size: 14px;
+}
+
+/* ================================================= */
+/* ANIMAÇÃO CONTROLADA PELO JAVASCRIPT */
+/* Os elementos iniciam invisíveis e aparecem */
+/* quando recebem a classe "mostrar" */
+/* ================================================= */
+
+.animar {
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+/* Estado final da animação */
+.animar.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================================= */
+/* RESPONSIVIDADE */
+/* Ajustes para telas menores que 768px */
+/* ================================================= */
+
+@media (max-width: 768px) {
+
+  /* Empilha logo e menu */
+  .topo .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Organiza os itens do menu em múltiplas linhas */
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* Transforma layouts de duas colunas em uma única coluna */
+  .banner-conteudo,
+  .sobre,
+  .produto-conteudo {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  /* Reduz o tamanho do título principal */
+  .banner-texto h2 {
+    font-size: 32px;
+  }
+
+  /* Cards passam a ocupar uma coluna */
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+}
